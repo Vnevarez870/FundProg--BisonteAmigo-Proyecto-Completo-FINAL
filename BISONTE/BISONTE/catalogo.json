@@ -1,0 +1,184 @@
+{
+  "alimentos": [
+    {
+      "id": "manzana",
+      "nombre": "Manzana",
+      "categoria": "Saludables",
+      "precio": 10,
+      "hambre": 15,
+      "salud": 6,
+      "energia": 4,
+      "diversion": 2,
+      "imagen": "Manzana.png"
+    },
+    {
+      "id": "brocoli",
+      "nombre": "Brocoli",
+      "categoria": "Saludables",
+      "precio": 12,
+      "hambre": 18,
+      "salud": 8,
+      "energia": 5,
+      "diversion": 0,
+      "imagen": "Brocoli.png"
+    },
+    {
+      "id": "zanahoria",
+      "nombre": "Zanahoria",
+      "categoria": "Saludables",
+      "precio": 11,
+      "hambre": 16,
+      "salud": 7,
+      "energia": 5,
+      "diversion": 1,
+      "imagen": "Zanahoria.png"
+    },
+    {
+      "id": "platano",
+      "nombre": "Platano",
+      "categoria": "Saludables",
+      "precio": 12,
+      "hambre": 17,
+      "salud": 5,
+      "energia": 8,
+      "diversion": 3,
+      "imagen": "Platano.png"
+    },
+    {
+      "id": "burger",
+      "nombre": "Burger",
+      "categoria": "Comida Rapida",
+      "precio": 22,
+      "hambre": 32,
+      "salud": -5,
+      "energia": 12,
+      "diversion": 6,
+      "imagen": "Burger.png"
+    },
+    {
+      "id": "pizza",
+      "nombre": "Pizza",
+      "categoria": "Comida Rapida",
+      "precio": 25,
+      "hambre": 35,
+      "salud": -6,
+      "energia": 10,
+      "diversion": 8,
+      "imagen": "Pizza.png"
+    },
+    {
+      "id": "papitas",
+      "nombre": "Papitas",
+      "categoria": "Comida Rapida",
+      "precio": 16,
+      "hambre": 22,
+      "salud": -4,
+      "energia": 6,
+      "diversion": 5,
+      "imagen": "Papitas.png"
+    },
+    {
+      "id": "taco",
+      "nombre": "Taco",
+      "categoria": "Comida Rapida",
+      "precio": 20,
+      "hambre": 28,
+      "salud": -4,
+      "energia": 9,
+      "diversion": 7,
+      "imagen": "Taco.png"
+    },
+    {
+      "id": "dona",
+      "nombre": "Dona",
+      "categoria": "Postres",
+      "precio": 15,
+      "hambre": 20,
+      "salud": -3,
+      "energia": 10,
+      "diversion": 8,
+      "imagen": "Dona.png"
+    },
+    {
+      "id": "helado",
+      "nombre": "Helado",
+      "categoria": "Postres",
+      "precio": 18,
+      "hambre": 22,
+      "salud": -2,
+      "energia": 8,
+      "diversion": 12,
+      "imagen": "Helado.png"
+    },
+    {
+      "id": "pastel",
+      "nombre": "Pastel",
+      "categoria": "Postres",
+      "precio": 24,
+      "hambre": 30,
+      "salud": -5,
+      "energia": 14,
+      "diversion": 12,
+      "imagen": "Pastel.png"
+    },
+    {
+      "id": "agua",
+      "nombre": "Agua",
+      "categoria": "Bebidas",
+      "precio": 8,
+      "hambre": 10,
+      "salud": 8,
+      "energia": 6,
+      "diversion": 2,
+      "imagen": "Agua.png"
+    },
+    {
+      "id": "jugo",
+      "nombre": "Jugo",
+      "categoria": "Bebidas",
+      "precio": 14,
+      "hambre": 16,
+      "salud": 6,
+      "energia": 10,
+      "diversion": 5,
+      "imagen": "Jugo.png"
+    },
+    {
+      "id": "soda",
+      "nombre": "Soda",
+      "categoria": "Bebidas",
+      "precio": 15,
+      "hambre": 15,
+      "salud": -4,
+      "energia": 12,
+      "diversion": 7,
+      "imagen": "Soda.png"
+    }
+  ],
+  "pociones": [
+    {
+      "id": "pocion_salud",
+      "nombre": "Pocion Salud",
+      "precio": 30,
+      "efecto_barra": "salud",
+      "cantidad_efecto": 35,
+      "imagen": "Curacion.png"
+    },
+    {
+      "id": "pocion_energia",
+      "nombre": "Pocion Energia",
+      "precio": 30,
+      "efecto_barra": "energia",
+      "cantidad_efecto": 40,
+      "imagen": "Energia.png"
+    },
+    {
+      "id": "pocion_felicidad",
+      "nombre": "Pocion Felicidad",
+      "precio": 30,
+      "efecto_barra": "diversion",
+      "cantidad_efecto": 38,
+      "imagen": "Felicidad.png"
+    }
+  ]
+}
